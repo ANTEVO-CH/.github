@@ -11,6 +11,7 @@
   <a href="https://antevo.ch">antevo.ch</a> &nbsp;·&nbsp;
   <a href="https://antevo.ch/mcp">Connect</a> &nbsp;·&nbsp;
   <a href="https://antevo.ch/mcp/build/">Build</a> &nbsp;·&nbsp;
+  <a href="https://worldriskatlas.com/">World Risk Atlas</a> &nbsp;·&nbsp;
   <a href="https://registry.modelcontextprotocol.io/v0/servers?search=ch.antevo">MCP Registry</a> &nbsp;·&nbsp;
   <a href="https://www.npmjs.com/package/@antevo/cli">npm</a> &nbsp;·&nbsp;
   <a href="mailto:contact@antevo.ch">contact@antevo.ch</a>
